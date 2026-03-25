@@ -1,0 +1,21 @@
+{
+  "name": "flowlinker-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing page premium para agência de marketing político FlowLinker — Three.js, parallax, 3D tilt, dock nav, sistema de leads",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}
